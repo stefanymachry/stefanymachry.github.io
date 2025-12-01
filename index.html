@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu Portfólio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+            @import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+        header {
+            background: #9958b8;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-family: "Leckerli One", cursive;
+        }
+        nav {
+            background: #8b36bd;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #c2c2c2;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid #b134eb;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #8523a3;
+        }
+
+        .projetos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .projeto-card {
+            background: rgb(243, 194, 255);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #8b36bd;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Stefany machry</h1>
+        <p></p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <p>Olá! sou uma adolecente que estuda de manhã e faz curso de TI a tarde, nao sei se essa e uma das áreas que quero seguir daqui pra fente
+                mais eu acho interesante, e é uma das minha opções para o futuro. </p>
+        </section>
+
+        <section id="projetos">
+            <h2>Projetos</h2>
+
+            <div class="projetos">
+                <div class="projeto-card">
+                    <h3>BuscaCEP</h3>
+                    <p>O BuscaCEP é um formulário que permite ao usuário digitar um CEP e automaticamente preencher os campos de endereço (rua, bairro, cidade, estado). </p>
+                </div>
+
+                <div class="projeto-card">
+                    <h3>site-bootstrap-5</h3>
+                    <p> o site-bootstrap-5 é um site institucional utilizando o Bootstrap, focado em medicina veterinária.
+                        O site apresenta informações sobre cuidados com animais, especialidades veterinárias, galeria de serviços, equipe e formas de contato.
+                        Além disso, o projeto inclui navegação responsiva, layout moderno e seções organizadas para facilitar a experiência do usuário.</p>
+                </div>
+
+                <div class="projeto-card">
+                    <h3>gerador-citaçoes</h3>
+                    <p>O gerador-citaçoes é uma aplicação web que exibe citações aleatórias ao clicar em um botão.
+                        O sistema utiliza JavaScript para selecionar frases mutivacionais, proporcionando uma experiência interativa e rápida.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>@ 2025.</p>
+    </footer>
+
+</body>
+</html>
